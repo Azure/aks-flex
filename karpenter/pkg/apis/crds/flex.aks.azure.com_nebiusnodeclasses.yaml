@@ -53,19 +53,19 @@ spec:
               allocateNodePublicIP:
                 default: false
                 type: boolean
+              maxPodsPerNode:
+                default: 110
+                description: |-
+                  MaxPodsPerNode is the maximum number of pods that can be scheduled on a single node.
+                  This value is advertised in the node's capacity and affects Karpenter's scheduling decisions.
+                format: int32
+                type: integer
               osDiskImageFamily:
                 default: ubuntu24.04-driverless
                 type: string
               osDiskSizeGB:
                 default: 128
                 description: OSDiskSizeGB is the size of the OS disk in GB.
-                format: int32
-                type: integer
-              maxPodsPerNode:
-                default: 110
-                description: |-
-                  MaxPodsPerNode is the maximum number of pods that can be scheduled on a single node.
-                  This value is advertised in the node's capacity and affects Karpenter's scheduling decisions.
                 format: int32
                 type: integer
               projectID:
