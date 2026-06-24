@@ -1,5 +1,8 @@
 # AKS Flex
 
+> [!WARNING]
+> This repo has been archived. The latest AKS Flex Node experience can be found at [Azure/AKSFlexNode](https://github.com/Azure/AKSFlexNode)
+
 AKS Flex lets you extend an Azure Kubernetes Service (AKS) cluster with nodes from external
 cloud providers or on-premises infrastructure. Worker nodes running on remote clouds or
 on-prem hardware join the AKS control plane over an encrypted overlay network, giving you
